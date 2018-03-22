@@ -40,7 +40,7 @@
 
 ### 流程图
 
-![](如何操作git_防止新代码被旧代码覆盖_的问题.jpg)
+![](https://github.com/wujungao/Git/blob/master/%E5%A6%82%E4%BD%95%E6%93%8D%E4%BD%9Cgit_%E9%98%B2%E6%AD%A2%E6%96%B0%E4%BB%A3%E7%A0%81%E8%A2%AB%E6%97%A7%E4%BB%A3%E7%A0%81%E8%A6%86%E7%9B%96_%E7%9A%84%E9%97%AE%E9%A2%98.jpg)
 
 	   
 ### 总结
